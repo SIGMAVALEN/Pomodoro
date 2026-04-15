@@ -1,0 +1,33 @@
+{
+"expo": {
+    "name": "pomodoro",
+    "slug": "pomodoro",
+    "version": "6.7.0",
+    "icon": "./assets/logo.png", 
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0B"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.valensigmaprime6767.pomodoro"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7218a4c0-bc9d-4f9a-ae10-682802aff38c"
+      }
+    }
+  }
+}
